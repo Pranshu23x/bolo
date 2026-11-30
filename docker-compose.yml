@@ -1,0 +1,9 @@
+# `docker compose up` serves the Demo Seva Portal on http://localhost:8080.
+# The Bolo agent itself is a Chrome extension: load ./extension with "Load unpacked" (see README).
+services:
+  portal:
+    image: nginx:1.27-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./portal:/usr/share/nginx/html:ro

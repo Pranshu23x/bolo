@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Bolo - voice agent for the web",
+  "version": "0.1.0",
+  "description": "Speak in your own language and Bolo fills forms and does web tasks for you. Hands-free and screen-reader friendly. Never submits without your spoken yes.",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel", "tabs", "scripting", "storage", "debugger", "webNavigation"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": { "default_title": "Open Bolo (Alt+Shift+B)" },
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Shift+B" }, "description": "Open Bolo" },
+    "toggle-mic": { "suggested_key": { "default": "Alt+Shift+M" }, "description": "Start or pause listening" }
+  },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

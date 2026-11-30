@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bolo pitch deck</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #1d2433; }
+  .s { width: 1280px; height: 720px; padding: 56px 72px; page-break-after: always; position: relative; overflow: hidden; background: #fff; }
+  .s:last-child { page-break-after: auto; }
+  .s::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: #0b4f8a; }
+  .tag { font-size: 18px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #0b4f8a; margin: 0 0 10px; }
+  h1 { font-size: 40px; margin: 0 0 20px; line-height: 1.15; }
+  h2 { font-size: 24px; margin: 0 0 8px; color: #0b4f8a; }
+  p, li { font-size: 21px; line-height: 1.4; }
+  ul { margin: 0; padding-left: 26px; }
+  li { margin-bottom: 7px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; }
+  .box { background: #f2f6fb; border-radius: 12px; padding: 20px 24px; }
+  .box p, .box li { font-size: 19px; }
+  .hi { font-family: "Nirmala UI", sans-serif; }
+  .foot { position: absolute; left: 72px; right: 72px; bottom: 26px; font-size: 15px; color: #6b7385; display: flex; justify-content: space-between; }
+  .title { background: #0b4f8a; color: #fff; display: flex; flex-direction: column; justify-content: center; }
+  .title::before { display: none; }
+  .title .big { font-size: 120px; font-weight: 700; margin: 0; line-height: 1; }
+  .title .hi { font-size: 50px; margin: 18px 0 30px; }
+  .title p { font-size: 27px; max-width: 980px; margin: 0 0 12px; }
+  .title .meta { font-size: 21px; opacity: .85; margin-top: 30px; }
+  table { border-collapse: collapse; width: 100%; font-size: 19px; }
+  td, th { text-align: left; padding: 7px 10px; border-bottom: 1px solid #d9e1ec; vertical-align: top; }
+  th { color: #0b4f8a; }
+</style>
+</head>
+<body>
+
+<section class="s title">
+  <p class="big">Bolo</p>
+  <p class="hi">बोलिए, काम हो जाएगा — just speak, and it gets done</p>
+  <p>A voice agent that fills Indian web forms for you. You speak in Hindi, Telugu, Tamil or another Indian language; Bolo does the typing, clicking and checking.</p>
+  <p class="meta">Scaler × Wispr “India Runs on Voice” · Round 2 · Team: Nancy, Pranshu Kumar<br>Code: github.com/Pranshu23x/bolo</p>
+</section>
+
+<section class="s">
+  <p class="tag">1 · The problem</p>
+  <h1>Government services moved online. The forms did not get easier.</h1>
+  <div class="cols">
+    <ul>
+      <li>Pension, scholarship, ration-card and welfare applications are long multi-page web forms, mostly in English or Hindi only.</li>
+      <li>Many citizens cannot fill them alone, so they depend on cyber cafés and Common Service Centre operators, and often pay informal fees.</li>
+      <li>Blind users meet page after page of unlabelled fields and image captchas.</li>
+    </ul>
+    <ul>
+      <li>One mistyped digit — a PIN code, a bank account — can sink an application, and the applicant may never learn why.</li>
+      <li>Today this task is done by <b>typing, tapping and filling forms</b>. People are comfortable speaking their own language; they are not comfortable with the form.</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Bolo · pitch deck</span><span>2</span></div>
+</section>
+
+<section class="s">
+  <p class="tag">2 · Our users</p>
+  <h1>People who can say what they need, but not type it</h1>
+  <div class="cols">
+    <div class="box"><h2>Primary</h2><ul>
+      <li><b>Elderly citizens</b> applying for pensions and benefits.</li>
+      <li><b>Blind and low-vision users</b> — Bolo has a full hands-free mode.</li>
+      <li><b>People with low literacy</b> or low English comfort, more at home in an Indian language than in a web form.</li>
+    </ul></div>
+    <div class="box"><h2>Through whom we reach them</h2><ul>
+      <li><b>CSC operators</b> and cyber cafés: the applicant speaks, the operator only supervises. Families filling forms for parents.</li>
+      <li><b>NGOs and organisations for blind people</b>, which already train users on screen readers.</li>
+    </ul></div>
+  </div>
+  <div class="box" style="margin-top:14px;padding:14px 24px"><h2>How many</h2><ul>
+    <li><b>149 million</b> Indians are aged 60+ (2022), rising to <b>347 million</b> by 2050 — UNFPA &amp; IIPS, India Ageing Report 2023.</li>
+    <li><b>4.8 million</b> blind people and <b>29.2 million</b> with moderate or severe visual impairment — National Blindness &amp; Visual Impairment Survey, 2019.</li>
+    <li><b>5.67 lakh</b> functional Common Service Centres (Oct 2025, MeitY) — each one a place where forms are filled for people today, and a channel for Bolo.</li>
+  </ul></div>
+  <div class="foot"><span>Bolo · pitch deck</span><span>3</span></div>
+</section>
+
+<section class="s">
+  <p class="tag">3 · What Bolo does</p>
+  <h1>Speak the task. Bolo fills the form, page by page.</h1>
+  <ul>
+    <li><b>1.</b> Press one key (or nothing, in hands-free mode) and say: <span class="hi">“मेरे लिए वृद्धावस्था पेंशन का फ़ॉर्म भर दो”</span> — “fill the old-age pension form for me”.</li>
+    <li><b>2.</b> Bolo opens the portal and fills it, saying each step aloud. It asks, in your language, for anything it does not know — all missing fields of a page at once.</li>
+    <li><b>3.</b> Captcha and OTP stay with the human: Bolo asks you to read them out.</li>
+    <li><b>4.</b> Before submitting it reads the form back <b>from the page itself</b>. In our demo the portal silently swaps two digits of the PIN code; Bolo catches it, puts the right value back and tells the user.</li>
+    <li><b>5.</b> Nothing is submitted without a spoken “हाँ / yes”. Then it reads out the application number, letter by letter.</li>
+    <li><b>6.</b> It also works for read-only tasks on real sites, e.g. a spoken Hindi question answered from Hindi Wikipedia.</li>
+  </ul>
+  <div class="foot"><span>Demo video: 3 minutes, in the submission</span><span>4</span></div>
+</section>
+
+<section class="s">
+  <p class="tag">4 · Why it can be trusted</p>
+  <h1>Safety rules live in code, not in the prompt</h1>
+  <div class="cols">
+    <div class="box"><h2>Enforced by code</h2><ul>
+      <li><b>Human-only captcha and OTP</b>: refused unless the user just said them.</li>
+      <li><b>No made-up details</b>: every number typed (Aadhaar, mobile, bank, PIN) must have been spoken by the user.</li>
+      <li><b>Read-back from the page</b> before any irreversible click; values the site changed are restored and re-checked.</li>
+      <li><b>Spoken yes</b> before Submit — and before pressing Enter in a filled form. “No” stops; unclear answers are asked again.</li>
+      <li>Aadhaar and bank numbers are masked when spoken.</li>
+    </ul></div>
+    <div class="box"><h2>Accessibility</h2><ul>
+      <li>Hands-free loop: listen → act → speak → listen.</li>
+      <li>Sound cues for “listening” and “got it”.</li>
+      <li>Voice commands that work mid-task: stop, repeat, where am I, help, slower, faster.</li>
+      <li>Keyboard shortcuts, screen-reader announcements, large-text high-contrast mode.</li>
+    </ul></div>
+  </div>
+  <div class="foot"><span>29 automated end-to-end safety checks pass with no API keys</span><span>5</span></div>
+</section>
+
+<section class="s">
+  <p class="tag">5 · What it depends on</p>
+  <h1>A Chrome extension plus Indian-language speech and an LLM</h1>
+  <table>
+    <tr><th>Layer</th><th>Provider</th><th>Fallback if it fails or runs out</th></tr>
+    <tr><td>Ears (speech-to-text)</td><td>Sarvam Saaras — 22 Indian languages, auto-detect</td><td>Groq Whisper → browser recogniser</td></tr>
+    <tr><td>Brain (LLM with tools)</td><td>Groq gpt-oss-120b</td><td>Sarvam 105B → smaller Groq models → OpenRouter</td></tr>
+    <tr><td>Voice (text-to-speech)</td><td>Sarvam Bulbul — 11 Indian languages</td><td>ElevenLabs → browser voice</td></tr>
+    <tr><td>Hands</td><td>Chrome extension (Manifest V3), real clicks via the Chrome debugger protocol</td><td>—</td></tr>
+  </table>
+  <ul style="margin-top:22px">
+    <li><b>Starts with no secret keys</b>; keys are pasted into Settings and stay in the user's browser. No Bolo server stores user data.</li>
+    <li><b>Limits today:</b> free tiers are small (a full form ≈ 30–40 model calls); complex single-page sites and captcha-heavy portals are still hard; portals must render as normal web pages.</li>
+  </ul>
+  <div class="foot"><span>Browser-control layer forked from Gemini-Browser-Agent (MIT)</span><span>6</span></div>
+</section>
+
+<section class="s">
+  <p class="tag">6 · If services get costly or stop working</p>
+  <h1>No single provider can stop Bolo</h1>
+  <div class="cols">
+    <div class="box"><h2>If a service stops</h2><ul>
+      <li>Every layer already falls back automatically, in code, for the rest of the session: Sarvam → Groq Whisper → browser for listening; Sarvam → ElevenLabs → browser voice for speaking.</li>
+      <li>The brain speaks the standard OpenAI-compatible API, so moving to another host (OpenRouter or any other) is a settings change, not a rewrite.</li>
+      <li>With no keys at all, the extension still opens and says which key is missing.</li>
+    </ul></div>
+    <div class="box"><h2>If it gets costly</h2><ul>
+      <li>The main model, gpt-oss-120b, is open-weights: it can be self-hosted, or swapped for the smaller gpt-oss-20b that Bolo already falls back to.</li>
+      <li>Bolo keeps cost down by design: old page snapshots are trimmed from the conversation, the recorder stops when you stop talking, so only your speech is sent.</li>
+      <li>Paid tiers for operators and departments are priced per completed form, so cost per form is covered.</li>
+    </ul></div>
+  </div>
+  <div class="foot"><span>Bolo · pitch deck</span><span>7</span></div>
+</section>
+
+<section class="s">
+  <p class="tag">7 · What we tested</p>
+  <h1>Tested end to end, including where it fails</h1>
+  <table>
+    <tr><th>Test</th><th>Result</th></tr>
+    <tr><td>Keyless safety suite in real Chromium (captcha/OTP, read-back, made-up numbers, yes/no, Enter key, stop)</td><td>29 / 29 pass</td></tr>
+    <tr><td>Full spoken-Hindi pension form: fill, captcha, OTP, read-back fix, spoken yes, submit</td><td>7 / 7 pass</td></tr>
+    <tr><td>Real sites, spoken: Hindi Wikipedia, Telugu Wikipedia, BBC News India</td><td>Correct answers</td></tr>
+    <tr><td>myScheme filter wizard; IRCTC train search; India Post PIN finder</td><td>Not yet — Bolo says honestly it could not finish instead of guessing</td></tr>
+  </table>
+  <p style="margin-top:22px">Failures in testing drove real fixes: the model once invented an Aadhaar number, once submitted with the Enter key, once misread the application number. Each is now blocked in code and covered by a test.</p>
+  <div class="foot"><span>Nothing was submitted on any real government site; the form demo uses a fictional practice portal</span><span>8</span></div>
+</section>
+
+<section class="s">
+  <p class="tag">8 · Launch plan</p>
+  <h1>From hackathon prototype to people filling real forms</h1>
+  <div class="cols">
+    <div class="box"><h2>Next 3 months</h2><ul>
+      <li>Open-source release (done) and a Chrome Web Store listing.</li>
+      <li>Pilot with a few CSC operators and one organisation for blind users; measure time per form, errors caught, and how often a human had to step in.</li>
+      <li>Hand-tested “recipes” for the most-used forms: old-age pension, scholarships, ration card.</li>
+    </ul></div>
+    <div class="box"><h2>After that</h2><ul>
+      <li>More languages and voices as Sarvam adds them; dialect testing with real users.</li>
+      <li>Android, where most first-time internet users are.</li>
+      <li><b>Model:</b> free for citizens; paid assisted mode for CSC operators, NGOs and departments, priced per completed form to cover speech and LLM costs.</li>
+    </ul></div>
+  </div>
+  <div class="foot"><span>Success = an applicant completes a form alone, by voice, with no wrong digit submitted</span><span>9</span></div>
+</section>
+
+</body>
+</html>

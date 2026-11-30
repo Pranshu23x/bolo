@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Application Status - Demo Seva Portal</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <strong>Demo Seva Portal / डेमो सेवा पोर्टल</strong>
+    <span class="tag">Fictional demo site for the Bolo voice agent. Not a government website.</span>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Check application status / आवेदन की स्थिति</h1>
+  <form id="f" class="card">
+    <label for="no">Application number / आवेदन संख्या</label>
+    <input id="no" placeholder="SEVA-2026-12345" autocomplete="off" />
+    <div class="actions"><button type="button" id="check">Check / देखें</button></div>
+    <p id="out" role="status"></p>
+  </form>
+</main>
+<script>
+  document.getElementById("check").addEventListener("click", () => {
+    const no = document.getElementById("no").value.trim().toUpperCase().replace(/\s+/g, "");
+    const rec = JSON.parse(localStorage.getItem("seva_apps") || "{}")[no];
+    document.getElementById("out").textContent = rec
+      ? `${rec.no}: ${rec.status}. Applicant ${rec.name}, submitted ${rec.submittedAt.slice(0, 10)}. Pension decision within 30 days.`
+      : "No application found with that number / इस संख्या से कोई आवेदन नहीं मिला";
+  });
+</script>
+</body>
+</html>

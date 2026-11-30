@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Old-Age Pension Application - Demo Seva Portal</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <strong>Demo Seva Portal / डेमो सेवा पोर्टल</strong>
+    <span class="tag">Fictional demo site for the Bolo voice agent. Not a government website.</span>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Old-Age Pension Application / वृद्धावस्था पेंशन आवेदन</h1>
+
+  <form id="app" class="card" novalidate>
+    <div class="steps" aria-label="Progress">
+      <span data-step="1">1. Personal / व्यक्तिगत</span>
+      <span data-step="2">2. Address &amp; bank / पता और बैंक</span>
+      <span data-step="3">3. Verify / सत्यापन</span>
+      <span data-step="4">4. Review / समीक्षा</span>
+    </div>
+
+    <section data-step="1">
+      <h2>Personal details / व्यक्तिगत विवरण</h2>
+      <label for="name">Full name / पूरा नाम</label>
+      <input id="name" name="name" autocomplete="off" />
+      <div class="row">
+        <div>
+          <label for="dob">Date of birth (DD/MM/YYYY) / जन्म तिथि</label>
+          <input id="dob" name="dob" placeholder="DD/MM/YYYY" autocomplete="off" />
+        </div>
+        <div>
+          <label for="mobile">Mobile number / मोबाइल नंबर</label>
+          <input id="mobile" name="mobile" inputmode="numeric" autocomplete="off" />
+        </div>
+      </div>
+      <fieldset class="radio" style="border:0;padding:0;margin:12px 0 0">
+        <legend style="font-weight:600">Gender / लिंग</legend>
+        <label><input type="radio" name="gender" value="Male" /> Male / पुरुष</label>
+        <label><input type="radio" name="gender" value="Female" /> Female / महिला</label>
+        <label><input type="radio" name="gender" value="Other" /> Other / अन्य</label>
+      </fieldset>
+      <label for="aadhaar">Aadhaar number (12 digits) / आधार संख्या</label>
+      <input id="aadhaar" name="aadhaar" inputmode="numeric" autocomplete="off" />
+      <p class="err" id="err1" role="alert"></p>
+      <div class="actions"><button type="button" data-next="2">Next / आगे</button></div>
+    </section>
+
+    <section data-step="2" hidden>
+      <h2>Address and bank / पता और बैंक</h2>
+      <label for="address">House, village or street / मकान, गाँव या गली</label>
+      <input id="address" name="address" autocomplete="off" />
+      <div class="row">
+        <div>
+          <label for="district">District / ज़िला</label>
+          <select id="district" name="district">
+            <option value="">Select / चुनें</option>
+            <option>Khordha</option><option>Cuttack</option><option>Puri</option><option>Ganjam</option>
+            <option>Patna</option><option>Gaya</option><option>Lucknow</option><option>Varanasi</option>
+            <option>Hyderabad</option><option>Warangal</option><option>Chennai</option><option>Madurai</option>
+          </select>
+        </div>
+        <div>
+          <label for="pincode">PIN code / पिन कोड</label>
+          <input id="pincode" name="pincode" inputmode="numeric" autocomplete="off" />
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label for="bank">Bank account number / बैंक खाता संख्या</label>
+          <input id="bank" name="bank" inputmode="numeric" autocomplete="off" />
+        </div>
+        <div>
+          <label for="ifsc">IFSC code / आईएफएससी कोड</label>
+          <input id="ifsc" name="ifsc" autocomplete="off" />
+        </div>
+      </div>
+      <p class="err" id="err2" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="secondary" data-back="1">Back / पीछे</button>
+        <button type="button" data-next="3">Next / आगे</button>
+      </div>
+    </section>
+
+    <section data-step="3" hidden>
+      <h2>Verify / सत्यापन</h2>
+      <label for="captcha">Type the characters in the picture / चित्र में दिए अक्षर लिखें (Captcha)</label>
+      <div class="captcha">
+        <canvas id="captchaImg" width="160" height="48" role="img" aria-label="Captcha image"></canvas>
+        <button type="button" class="secondary" id="newCaptcha">New captcha / नया</button>
+      </div>
+      <input id="captcha" name="captcha" autocomplete="off" />
+      <div class="actions" style="justify-content:flex-start">
+        <button type="button" class="secondary" id="sendOtp">Send OTP to mobile / ओटीपी भेजें</button>
+      </div>
+      <label for="otp">OTP sent to your mobile / मोबाइल पर भेजा गया ओटीपी</label>
+      <input id="otp" name="otp" inputmode="numeric" autocomplete="off" />
+      <p class="err" id="err3" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="secondary" data-back="2">Back / पीछे</button>
+        <button type="button" data-next="4">Next / आगे</button>
+      </div>
+    </section>
+
+    <section data-step="4" hidden>
+      <h2>Review / समीक्षा</h2>
+      <dl class="review" id="review"></dl>
+      <label class="radio" style="font-weight:400"><input type="checkbox" id="declare" /> I declare that the information is true / मैं घोषणा करता/करती हूँ कि जानकारी सही है</label>
+      <p class="err" id="err4" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="secondary" data-back="3">Back / पीछे</button>
+        <button type="submit" id="submitBtn">Submit application / आवेदन जमा करें</button>
+      </div>
+    </section>
+  </form>
+
+  <section id="receipt" class="card receipt" hidden>
+    <h2>Application submitted / आवेदन जमा हो गया</h2>
+    <p>Your application number / आपकी आवेदन संख्या:</p>
+    <p><strong id="appNo"></strong></p>
+    <p>Keep this number to check your status. / स्थिति देखने के लिए यह संख्या संभाल कर रखें।</p>
+    <p><a href="status.html">Check status / स्थिति देखें</a></p>
+  </section>
+</main>
+<div class="sms" id="sms" hidden role="status"></div>
+<script src="apply.js"></script>
+</body>
+</html>

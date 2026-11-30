@@ -1,0 +1,15 @@
+{
+  "name": "bolo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bolo: a voice agent that does web tasks for people who find typing and forms hard.",
+  "scripts": {
+    "portal": "node scripts/serve-portal.mjs",
+    "test:safety": "node tests/e2e.mjs safety",
+    "test:agent": "node tests/e2e.mjs agent",
+    "test:e2e": "node tests/e2e.mjs all"
+  },
+  "devDependencies": { "playwright": "^1.50.0" },
+  "license": "MIT"
+}
